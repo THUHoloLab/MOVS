@@ -22,11 +22,6 @@ Run the commands from the directory containing this README. In a Python virtual 
 python -m pip install torch torchvision numpy scipy matplotlib scikit-learn scikit-image
 ```
 
-## Evaluate stored experimental feature maps
-
-Place the preprocessed test tensors and matching checkpoints at the paths below. The `.pt` files contain `obj`, `label`, `sim_encode`, and `exp_encode`. The evaluation uses `exp_encode` and `label`. Downloading the original MNIST or Weizmann dataset does not provide the experimentally captured maps used here.
-
-
 ## Manuscript
 
 Danlin Xu, Yuchen Ma, Haoyu Yue, Wenyang Hu, Guangzhou Geng, Baogang Quan, Yunhui Gao, and Liangcai Cao. *A versatile meta-optical vision sensor for efficient perception.*
