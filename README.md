@@ -22,6 +22,18 @@ Run the commands from the directory containing this README. In a Python virtual 
 python -m pip install torch torchvision numpy scipy matplotlib scikit-learn scikit-image
 ```
 
+### The architecture of the meta-optical vision sensor
+
+![Architecture and working principle of MOVS](./video1.gif)
+
+### Target classification with the meta-optical vision sensor
+
+![Target classification with MOVS](./video2.gif)
+
+### Video-based human action recognition with the meta-optical vision sensor
+
+![Video-based human action recognition with MOVS](./video3.gif)
+
 ## Manuscript
 
 Danlin Xu, Yuchen Ma, Haoyu Yue, Wenyang Hu, Guangzhou Geng, Baogang Quan, Yunhui Gao, and Liangcai Cao. *A versatile meta-optical vision sensor for efficient perception.*
